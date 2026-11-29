@@ -1,6 +1,6 @@
 <div align="center">
 
-# Noro
+# Norocio
 
 **Hold, receive, convert and pay out money for your organisation and its customers, through one API.**
 
